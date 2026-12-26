@@ -2,6 +2,13 @@
 
 Unofficial JioSaavn API built with Hono and TypeScript: search, songs, albums, artists, playlists and more.
 
+## API URL
+
+https://cheerful-gianna-jsusuhdgdhd-5711db68.cloud.mistral.run
+
+- Docs: https://cheerful-gianna-jsusuhdgdhd-5711db68.cloud.mistral.run/docs
+- Search: https://cheerful-gianna-jsusuhdgdhd-5711db68.cloud.mistral.run/api/search/songs?query=Believer
+
 ## Run
 
 ```sh
